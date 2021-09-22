@@ -1,0 +1,58 @@
+FUScaBR settings are stored in JSON files. The common.json file (inside the conf/ folder) stores the global library settings. Each module can have its own configuration file, which must be located inside the conf/modules folder.
+
+Below is a reference of all configuration entries (global and module-specific) for the latest version of FUScaBR:
+
+
+### Align module (conf/modules/align.json)
+
+| Option             | Type    | Default value | Description                                                                                                                  |
+|--------------------|---------|---------------|------------------------------------------------------------------------------------------------------------------------------|
+| moveAnchorOffset   | Integer | `10`          | The number of pixels the anchor element will move (when using keyboard arrow shortcuts)                                      |
+| anchorBorderColor  | String  | `#008000`     | The CSS color of the border that will be drawn around the anchor element.                                                    |
+| elementBorderColor | String  | `#FF7A00`     | The CSS color of the border that will be drawn around an element when it is selected (does not apply to the anchor element). |
+| hoverBorderColor   | String  | `#F1F116`     | The CSS color of the border that will be drawn around an unselected element when the mouse cursor is over it.                |
+
+
+### Calendar module (conf/modules/calendar.json)
+
+ Option              | Type             | Default value                                             | Description                                                                                                                                                                                                                                                      |
+|---------------------|------------------|-----------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| flatpickrFile       | String           | `resources/fuscabr/lib/flatpickr/flatpickr.min.js`        | The path to the main Flatpickr library Javascript file.                                                                                                                                                                                                          |
+| flatpickrCSSFile    | String           | `resources/fuscabr/lib/flatpickr/flatpickr.min.css`       | The path to the main Flatpickr library CSS file.                                                                                                                                                                                                                 |
+| flatpickrLocaleFile | String           | `resources/fuscabr/lib/flatpickr/l10ns/allLocales.min.js` | The path to the Javascript file containing one (or more) translations for Flatpickr.                                                                                                                                                                             |
+| detectBrowserLocale | Boolean          | `true`                                                    | If true, the module will try to detect the current browser language. If false, the module will use the same globally configured language for FUScaBR. In both cases, if the specified language is not found, the calendar will be displayed in English.          |
+| rules               | Array of objects | (omitted)                                                 | This array contains objects that define the rules for creating Flatpickr calendars. Currently there is only one rule, which generates the calendars for the "Graphics Comparator" component of the Graphical Views. **We do not recommend changing this entry.** |
+
+
+### Code Snippet module (conf/modules/csnippet.json)
+
+| Option                      | Type             | Default value                                                             | Description                                                                             |
+|-----------------------------|------------------|---------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
+| htmlTemplatesFolder         | String           | `resources/fuscabr/templates/html/`                                       | The path to the folder containing the HTML code templates.                              |
+| serverScriptTemplatesFolder | String           | `resources/fuscabr/templates/serverside/`                                 | The path to the folder containing the serverside script templates.                      |
+| templatesLoadTimeout        | Integer          | `15000`                                                                   | The timeout (in milliseconds) to attempt to load an HTML or serverside script template. |
+| htmlTemplates               | Array of objects | See the [HTML Templates](#html-templates) table                           | This entry is used to register files that will be used as HTML code templates.          |
+| serverScriptTemplates       | Array of objects | See the [Serverside Script Templates](#serverside-script-templates) table | This entry is used to register files that will be used as serverside script templates.  |
+
+#### HTML Templates
+
+#### Serverside Script Templates
+
+
+### Chart module (conf/modules/chart.json)
+
+| Option                  | Type    | Default value                               | Description                                                                                                                                                                                                                                             |
+|-------------------------|---------|---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| chartJSFile             | String  | `resources/fuscabr/lib/Chart.bundle.min.js` | The path to the main Chart.js library Javascript file.                                                                                                                                                                                                  |
+| fallbackBackgroundColor | String  | `#2583E8B8`                                 | This color is used to fill series in a chart, if no color is specified.                                                                                                                                                                                 |
+| fallbackBorderColor     | String  | `#2583E8B8`                                 | This color is used in the series outline of a chart, if no color is specified.                                                                                                                                                                          |
+| enableDatapointWarnings | Boolean | `true`                                      | This is a backwards compatibility setting, if `true` it will display a warning if you try to associate an incompatible point type to the graph (e.g., an image data point). Note that even with this setting turned off such warnings may still appear. |
+| refreshTime             | Integer | `250`                                       | The time (in milliseconds) for one cycle to update the created chart values.                                                                                                                                                                            |
+| timeOptions             | Object  | (omitted)                                   | This object stores parameters for the timescale of charts created with Chart.js. To learn more about changing these values, check the [Chart.js documentation](https://www.chartjs.org/docs/2.9.4/axes/cartesian/time.html#configuration-options).      |
+
+
+### Fixes module (conf/modules/fixes.json)
+ Option                     | Type    | Default value | Description                                                                                                                                                                                           |
+|----------------------------|---------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| enablePreventViewDeleting  | Boolean | `false`       | When `true`, clicking the `Delete` button when editing a graphical view will display a message asking for further confirmation. It is only recommended to enable this fix on ScadaBR 1.0CE or earlier |
+| enableChangePositionEditor | Boolean | `true`        | When `true`, FUScaBR will change the positioning of the "floating windows" that are displayed when editing a graphical view, placing them closer to the mouse cursor.                                 |
