@@ -1,7 +1,19 @@
-FUScaBR settings are stored in JSON files. The common.json file (inside the conf/ folder) stores the global library settings. Each module can have its own configuration file, which must be located inside the conf/modules folder.
+FUScaBR settings are stored in JSON files. The `common.json` file (inside the `conf/` folder) stores the global library settings. Each module can have its own configuration file, which must be located inside the `conf/modules` folder.
+
+You can change FUScaBR settings simply by editing these JSON files. **Caution: Always check that after an edit the JSON file remains valid.** A good tool for validating JSON files is the website https://jsonlint.com/. 
 
 Below is a reference of all configuration entries (global and module-specific) for the latest version of FUScaBR:
 
+### Global settings (conf/common.json)
+
+| Option       | Type             | Default value                             | Description                                                                                                                                                                                                                                                                                                                        |
+|--------------|------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| language     | String           | `en`                                      | Language to be used by FUScaBR (insert language code in ISO 639-1 format [2 letters])                                                                                                                                                                                                                                              |
+| languageFile | String           | `resources/fuscabr/conf/i18n/en.json` (*) | The path to the JSON file containing the translation of FUScaBR in the language to be used.                                                                                                                                                                                                                                        |
+| modulesPath  | String           | `resources/fuscabr/modules/minified/`     | The folder containing the FUScaBR modules Javascript files. **By default, FUScaBR uses the minified version of the files to speed up loading**                                                                                                                                                                                     |
+| modules      | Array of objects | (omitted)                                 | Each object in this array registers a FUScaBR module. The `name` property sets the name of the module, `file` sets the name of its main Javascript file, the `pages` array specifies which ScadaBR pages FUScaBR will load this module into, and the `enabled` property lets you disable a module without having to unregister it. |
+
+(*) Some FUScaBR installation methods may allow installation in other languages, changing the default value of this property.
 
 ### Align module (conf/modules/align.json)
 
