@@ -1,6 +1,6 @@
 ## Welcome to the FUScaBR Wiki!
 
-This is the official documentation of the FUScaBR library. Currently some documentation pages may be missing. As I have free time I will complete the documentation.
+This is the official documentation of the FUScaBR library, the most powerful library to enhance your ScadaBR.
 
 ## A brief summary of the FUScaBR structure
 
