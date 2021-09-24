@@ -1,6 +1,6 @@
 Since version 2.0, FUScaBR has multiple language support. Each FUScaBR translation into a language is a JSON file, which is located in `conf/i18n/`.
 
-**To change the current language of your FUScaBR installation, edit the `common.json` file.** Change the `language` entry, entering the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (2 letters) of the desired language, and change the `languageFile` parameter, entering the path to the JSON file corresponding to the language. Learn more about FUScaBR configuration parameters in [FUScaBR settings](../FUScaBR-settings).
+**To change the current language of your FUScaBR installation, edit the `common.json` file.** Change the `language` entry, entering the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) (2 letters) of the desired language, and change the `languageFile` parameter, entering the path to the JSON file corresponding to the language. Learn more about FUScaBR configuration parameters in [FUScaBR settings](https://github.com/celsou/fuscabr/wiki/FUScaBR-settings).
 
 **In order to have a new translation displayed in your browser, you may need to clear your cache.**
 
