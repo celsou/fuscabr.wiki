@@ -20,9 +20,9 @@ To identify which elements should be aligned, you must first select a set of ele
 
 ## Anchor-related options
 The following options allow you to manipulate the position and behavior of the _anchor element_ (that is, the first selected element):
-    - `Anchor position controls`: Allows you to change the X and Y coordinates of the anchor in the Graphical View. Enter a custom value for **X** and **Y** and press `OK` to change the position.
-    - `Move with keyboard arrows`: If selected, allows you to move the anchor using the arrow keys on the keyboard. By default, each time an arrow is pressed the anchor moves by a multiple of `10px` (this value can be changed in the [module settings](https://github.com/celsou/fuscabr/wiki/FUScaBR-settings#align-module-confmodulesalignjson)).
-    - `Elements follow anchor`: If selected, whenever the anchor position changes, the other selected elements will be moved to follow the new anchor position.
+- `Anchor position controls`: Allows you to change the X and Y coordinates of the anchor in the Graphical View. Enter a custom value for **X** and **Y** and press `OK` to change the position.
+- `Move with keyboard arrows`: If selected, allows you to move the anchor using the arrow keys on the keyboard. By default, each time an arrow is pressed the anchor moves by a multiple of `10px` (this value can be changed in the [module settings](https://github.com/celsou/fuscabr/wiki/FUScaBR-settings#align-module-confmodulesalignjson)).
+- `Elements follow anchor`: If selected, whenever the anchor position changes, the other selected elements will be moved to follow the new anchor position.
     ![Elements following anchor animation](followAnchor.gif)
 ## Alignment categories
 Alignment features are divided into 3 "categories": Alignments (top, bottom, left, right), Centering (vertical, horizontal) and Distribution (vertical, horizontal). Below is detailed how each alignment feature behaves.
@@ -31,38 +31,46 @@ Alignment features are divided into 3 "categories": Alignments (top, bottom, lef
 
 #### Top alignment
 Top alignment shifts the top margin of each element so that it has the same position as the top margin of the anchor.
+
 ![Top alignment](topAlig.png)
 
 #### Bottom alignment
 Bottom alignment shifts the bottom margin of each element so that it has the same position as the bottom margin of the anchor.
+
 ![Bottom alignment](botAlig.png)
 
 #### Left alignment
 Left alignment shifts the left margin of each element so that it has the same position as the left margin of the anchor.
+
 ![Left alignment](lefAlig.png)
 
 #### Right alignment
-Right alignment shifts the right margin of each element so that it has the same position as the right margin of the anchor. 
+Right alignment shifts the right margin of each element so that it has the same position as the right margin of the anchor.
+
 ![Right alignment](rigAlig.png)
 
 ### Centering
 
 #### Horizontal centering
 Horizontal centering aligns the height center of each element to match the height center of the anchor.
+
 ![Horizontal centering](horCent.png)
 
 #### Vertical centering
 Vertical centering aligns the width center of each element to match the width center of the anchor.
+
 ![Vertical centering](verCent.png)
 
 ### Distribution
 
 #### Horizontal distibution
 Horizontal distribution shifts elements horizontally so that they have the same horizontal distance from each other. In this context, the anchor behaves as if it were a common element.
+
 ![Horizontal distribution](horDist.png)
 
 #### Vertical distribution
 Vertical distribution shifts elements vertically so that they have the same vertical distance from each other. In this context, the anchor behaves as if it were a common element.
+
 ![Vertical distribution](verDist.png)
 
 ## Keyboard shortcuts
