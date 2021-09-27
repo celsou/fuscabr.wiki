@@ -23,9 +23,10 @@ The following options allow you to manipulate the position and behavior of the _
 - `Anchor position controls`: Allows you to change the X and Y coordinates of the anchor in the Graphical View. Enter a custom value for **X** and **Y** and press `OK` to change the position.
 - `Move with keyboard arrows`: If selected, allows you to move the anchor using the arrow keys on the keyboard. By default, each time an arrow is pressed the anchor moves by a multiple of `10px` (this value can be changed in the [module settings](https://github.com/celsou/fuscabr/wiki/FUScaBR-settings#align-module-confmodulesalignjson)).
 - `Elements follow anchor`: If selected, whenever the anchor position changes, the other selected elements will be moved to follow the new anchor position.
+
     ![Elements following anchor animation](followAnchor.gif)
 ## Alignment categories
-Alignment features are divided into 3 "categories": Alignments (top, bottom, left, right), Centering (vertical, horizontal) and Distribution (vertical, horizontal). Below is detailed how each alignment feature behaves.
+Alignment features are divided into 3 "categories": **Alignments** (top, bottom, left, right), **Centering** (vertical, horizontal) and **Distribution** (vertical, horizontal). Below is detailed how each alignment feature behaves:
 
 ### Alignments
 
