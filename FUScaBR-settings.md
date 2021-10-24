@@ -24,6 +24,20 @@ Below is a reference of all configuration entries (global and module-specific) f
 | elementBorderColor | String  | `#FF7A00`     | The CSS color of the border that will be drawn around an element when it is selected (does not apply to the anchor element). |
 | hoverBorderColor   | String  | `#F1F116`     | The CSS color of the border that will be drawn around an unselected element when the mouse cursor is over it.                |
 
+### Code Editor module
+
+| Option            | Type   | Default value | Description |
+|-------------------|--------|---------------|-------------|
+| baseFolder        | String |               |             |
+| theme             | String |               |             |
+| themesFolder      | String |               |             |
+| modesFolder       | String |               |             |
+| addonsFolder      | String |               |             |
+| editorSize        | Object |               |             |
+| editorBorderColor | String |               |             |
+| editorFontSize    | String |               |             |
+| watchdogInterval  | String |               |             |
+
 
 ### Calendar module (conf/modules/calendar.json)
 
