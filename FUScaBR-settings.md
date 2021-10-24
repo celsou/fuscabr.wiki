@@ -48,7 +48,55 @@ Below is a reference of all configuration entries (global and module-specific) f
 
 #### HTML Templates
 
+In FUScaBR, HTML code templates are .html files stored in the folder defined by the `htmlTemplatesFolder` setting. These templates are registered in the Code Snippet module settings through objects. These objects contain the following properties:
+1. `file` - define the html filename (without the full path)
+2. `i18n` - defines a translation key (which must also be in the FUScaBR translation files)
+3. `desc` - defines a short description of the template, which will be used if the translation for the `i18n` key is not found.
+
+The table below registers all the templates registered in the `htmlTemplates` array, from the latest FUScaBR version:
+
+| file                    | i18n                 | desc                         |
+|-------------------------|----------------------|------------------------------|
+| acnowledgeAlarms.html   | acknowledge_alarms   | Acknowledge alarms button    |
+| buttonChangePage.html   | button_change_page   | Button (change page)         |
+| clock.html              | clock                | Digital clock                |
+| fullScreen.html         | full_screen          | Toggle Full Screen           |
+| HTMLImage.html          | html_image           | HTML image                   |
+| runMultipleScripts.html | run_multiple_scripts | Run multiple ScadaBR scripts |
+| silenceAlarms.html      | silence_alarms       | Silence alarms button        |
+| simpleText.html         | simple_text          | Simple text example          |
+
+
 #### Serverside Script Templates
+
+In FUScaBR, server-side scripts templates are .js files stored in the folder defined by the `serverScriptTemplatesFolder` setting. These templates are registered in the Code Snippet module settings through objects. These objects contain the following properties:
+1. `file` - define the script filename (without the full path)
+2. `i18n` - defines a translation key (which must also be in the FUScaBR translation files)
+3. `desc` - defines a short description of the template, which will be used if the translation for the `i18n` key is not found.
+
+The table below registers all the templates registered in the `serverScriptTemplates` array, from the latest FUScaBR version:
+
+| file                     | i18n                    | desc                                |
+|--------------------------|-------------------------|-------------------------------------|
+| activeUsersTable.js      | active_users_table      | Active users table                  |
+| binaryText.js            | binary_text             | Binary text                         |
+| changePassword.js        | change_password         | Change user password (experimental) |
+| checkbox.js              | checkbox                | Checkbox                            |
+| customizableDataPoint.js | customizable_data_point | Customizable data point             |
+| demoFunctions.js         | demo_functions          | Demo functions                      |
+| dropDownSelector.js      | drop_down_selector      | Drop-down selector                  |
+| fuscabrChartTime.js      | fuscabr_chart_time      | FUScaBR Chart (time based)          |
+| fuscabrChartLatest.js    | fuscabr_chart_latest    | FUScaBR Chart (latest values)       |
+| gauge.js                 | gauge                   | Gauge                               |
+| historyCSV.js            | history_csv             | Point values history download (CSV) |
+| horizontalBar.js         | horizontal_bar          | Bar (horizontal)                    |
+| verticalBar.js           | vertical_bar            | Bar (vertical)                      |
+| imageButton.js           | image_button            | Button (image)                      |
+| imageSequence.js         | image_sequence          | Image sequence                      |
+| numericSelector.js       | numeric_selector        | Numeric selector                    |
+| pulseButton.js           | pulse_button            | Button (pulse)                      |
+| showUsername.js          | show_username           | Show username                       |
+| slider.js                | slider                  | Slider selector                     |
 
 
 ### Chart module (conf/modules/chart.json)
