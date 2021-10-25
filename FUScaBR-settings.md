@@ -8,7 +8,7 @@ Below is a reference of all configuration entries (global and module-specific) f
 
 | Option       | Type             | Default value                             | Description                                                                                                                                                                                                                                                                                                                        |
 |--------------|------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| language     | String           | `en`                                      | Language to be used by FUScaBR (insert language code in ISO 639-1 format [2 letters])                                                                                                                                                                                                                                              |
+| language     | String           | `en`                                      | Language to be used by FUScaBR (insert language code in ISO 639-1 format [2 letters]).                                                                                                                                                                                                                                             |
 | languageFile | String           | `resources/fuscabr/conf/i18n/en.json` (*) | The path to the JSON file containing the translation of FUScaBR in the language to be used.                                                                                                                                                                                                                                        |
 | modulesPath  | String           | `resources/fuscabr/modules/minified/`     | The folder containing the FUScaBR modules Javascript files. **By default, FUScaBR uses the minified version of the files to speed up loading**                                                                                                                                                                                     |
 | modules      | Array of objects | (omitted)                                 | Each object in this array registers a FUScaBR module. The `name` property sets the name of the module, `file` sets the name of its main Javascript file, the `pages` array specifies which ScadaBR pages FUScaBR will load this module into, and the `enabled` property lets you disable a module without having to unregister it. |
@@ -19,29 +19,29 @@ Below is a reference of all configuration entries (global and module-specific) f
 
 | Option             | Type    | Default value | Description                                                                                                                  |
 |--------------------|---------|---------------|------------------------------------------------------------------------------------------------------------------------------|
-| moveAnchorOffset   | Integer | `10`          | The number of pixels the anchor element will move (when using keyboard arrow shortcuts)                                      |
+| moveAnchorOffset   | Integer | `10`          | The number of pixels the anchor element will move (when using keyboard arrow shortcuts)     .                                 |
 | anchorBorderColor  | String  | `#008000`     | The CSS color of the border that will be drawn around the anchor element.                                                    |
 | elementBorderColor | String  | `#FF7A00`     | The CSS color of the border that will be drawn around an element when it is selected (does not apply to the anchor element). |
 | hoverBorderColor   | String  | `#F1F116`     | The CSS color of the border that will be drawn around an unselected element when the mouse cursor is over it.                |
 
 ### Code Editor module
 
-| Option            | Type   | Default value | Description |
-|-------------------|--------|---------------|-------------|
-| baseFolder        | String |               |             |
-| theme             | String |               |             |
-| themesFolder      | String |               |             |
-| modesFolder       | String |               |             |
-| addonsFolder      | String |               |             |
-| editorSize        | Object |               |             |
-| editorBorderColor | String |               |             |
-| editorFontSize    | String |               |             |
-| watchdogInterval  | String |               |             |
+| Option            | Type   | Default value                             | Description                                                                                                                                                                                                           |
+|-------------------|--------|-------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| baseFolder        | String | `resources/fuscabr/lib/codemirror/`       | The path to the main folder containing the CodeMirror library.                                                                                                                                                        |
+| theme             | String | `codemirror.css`                          | The theme to be used in all editors. It must be the name of a file in the `themesFolder` folder or use the default value `codemirror.css`.                                                                            |
+| themesFolder      | String | `resources/fuscabr/lib/codemirror/theme/` | The path to the folder containing CodeMirror CSS themes.                                                                                                                                                              |                                                                                                                                                
+| modesFolder       | String | `resources/fuscabr/lib/codemirror/mode/`  | The path to the folder containing the CodeMirror language modes                                                                                                                                                       |
+| addonsFolder      | String | `resources/fuscabr/lib/codemirror/addon/` | The path to the folder containing the CodeMirror addons                                                                                                                                                               |
+| editorSize        | Object | (ommited)                                 | The properties of this object (which are other objects) define the dimensions, in pixels, of the editors to be displayed on each of the ScadaBR pages. This can be configured by the `height` and `width` properties. |
+| editorBorderColor | String | `#BFBFBF`                                 | The border color of the editors. By default a light gray tone is used.                                                                                                                                                |
+| editorFontSize    | String | `11px`                                    | The font size of the editors. You need to specify the CSS unit (e.g., "px" or "pt").                                                                                                                                  |
+| watchdogInterval  | String | `50`                                      | Interval, in milliseconds, used by the Code Editor module on pages where the updating of editors depends on a "watchdog" mechanism.                                                                                   |
 
 
 ### Calendar module (conf/modules/calendar.json)
 
- Option              | Type             | Default value                                             | Description                                                                                                                                                                                                                                                      |
+| Option              | Type             | Default value                                             | Description                                                                                                                                                                                                                                                      |
 |---------------------|------------------|-----------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | flatpickrFile       | String           | `resources/fuscabr/lib/flatpickr/flatpickr.min.js`        | The path to the main Flatpickr library Javascript file.                                                                                                                                                                                                          |
 | flatpickrCSSFile    | String           | `resources/fuscabr/lib/flatpickr/flatpickr.min.css`       | The path to the main Flatpickr library CSS file.                                                                                                                                                                                                                 |

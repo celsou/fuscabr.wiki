@@ -1,3 +1,5 @@
+## Summary
+
 - [Automatic installation](#automatic-installation)
     - [Windows installer](#windows-installer)
     - [Linux installer](#linux-installer)
@@ -7,6 +9,30 @@
 ## Automatic installation
 
 ### Windows installer
+
+1. Download the file `FUScaBR_Setup_Windows.exe` and execute it
+2. Select the language
+
+![image](win1.png)
+3. Click Next
+
+![image](win2.png)
+4. Accept license
+
+![image](win3.png)
+5. Select folder
+
+![image](win4.png)
+6. Click Next
+
+![image](win5.png)
+7. Click install
+
+![image](win6.png)
+8. Finish!
+
+![image](win7.png)
+
 
 ### Linux installer
 
