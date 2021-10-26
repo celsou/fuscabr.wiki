@@ -2,6 +2,13 @@
 
 Welcome to the Wiki of the FUScaBR library, the most powerful library to enhance your ScadaBR. Here you can find the FUScaBR documentation, information about the library, and usage tips.
 
+### Useful pages
+
+- [Installation tutorial](https://github.com/celsou/fuscabr/wiki/Installation)
+- [Align module tutorial](https://github.com/celsou/fuscabr/wiki/Using-Align-module)
+- [FUScaBR settings reference](https://github.com/celsou/fuscabr/wiki/FUScaBR-settings)
+- [FUScaBR localization](https://github.com/celsou/fuscabr/wiki/FUScaBR-localization)
+
 ## FUScaBR history
 I created the FUScaBR library in the beginning of 2021. Initially my intention was to correct some small bugs that existed in ScadaBR 1.0, and add a alignment feature in the Graphic Views (because aligning elements manually was an extremely difficult task). The name FUScaBR is an acronym for "funções úteis para o ScadaBR", which we could translate as "Useful Features for ScadaBR". Since, in Portuguese, the word "fusca" is used to refer to the Volkswagen Beetle, the FUScaBR logo is a car that resembles a Beetle.
 
@@ -11,13 +18,14 @@ Throughout 2021 I started wrapping myself closer to the ScadaBR project. With th
 
 ## A brief summary of the FUScaBR structure
 
-- Since version 2.0, FUScaBR is based on modules. Each module adds specific functionality to ScadaBR. The modules present in version 2.0 are:
+- Since version 2.0, FUScaBR is based on modules. Each module adds specific functionality to ScadaBR. The modules present in the latest version are:
 
-   - Align module (`align.js`): adds alignment capabilities to Graphical View.
-   - Calendar module (calendar.js): allows you to use an interactive calendar to select dates in the "Chart Comparator" component of the Graphic View.
-   - Chart module (`chart.js`): allows you to integrate the Chart.js library with ScadaBR's "server-side scripts". The server-side script templates required for this are included in the Code Snippet module.
-   - Code Snippet module (`csnippet.js`): it allows the use of several ready-made code templates with the "HTML" and "server-side script" components in the Graphic View. In addition, you can create your own templates and add them to the module.
-   - Fixes module (`fixes.js`): Corrects some bugs present in specific versions of ScadaBR. Check the module settings to enable or disable fixes individually.
+   - **Align module** (align.js): adds alignment capabilities to Graphical View.
+   - **Calendar module** (calendar.js): allows you to use an interactive calendar to select dates in the "Chart Comparator" component of the Graphic View.
+   - **Chart module** (chart.js): allows you to integrate the [Chart.js library](https://www.chartjs.org/) with ScadaBR's "server-side scripts". The server-side script templates required for this are included in the Code Snippet module.
+   - **Code Editor module** (ceditor.js): integrates the powerful [CodeMirror](https://codemirror.net/) code editor to ScadaBR, improving the user experience when using resources involving script creation.
+   - **Code Snippet module** (csnippet.js): it allows the use of several ready-made code templates with the "HTML" and "server-side script" components in the Graphic View. In addition, you can create your own templates and add them to the module. 
+   - **Fixes module** (fixes.js): corrects some bugs present in specific versions of ScadaBR. Check the module settings to enable or disable fixes individually.
 
 - All FUScaBR modules are located in the `resources/fuscabr/modules/` folder. By default, FUScaBR uses the minified version of the Javascript files of each module. The minified files are located in `resources/fuscabr/modules/minified/`. 
 

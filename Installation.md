@@ -6,9 +6,11 @@
 - [Manual installation](#manual-installation)
 - [Uninstalling FUScaBR](#uninstalling-fuscabr)
 
+
 ## Automatic installation
 
 Since FUScaBR 2.1, there are installers that can automatically install and update FUScaBR on Windows and Linux. See how to use them in this section.
+
 
 ### Windows installer
 
@@ -48,20 +50,68 @@ To install or update FUScaBR on Windows, follow these steps:
 
 9. Clear your browser's cache and enjoy FUScaBR!
 
+
 ### Linux installer
+
+1. Go to the [downloads page](https://github.com/celsou/fuscabr/releases/latest) and get the latest version of FUScaBR. Download the `FUScaBR_Setup_Linux.zip` file.
+
+2. Extract the `FUScaBR_Setup_Linux.zip` file.
+
+3. Find the `install.sh` script and give it execute permission. This can be done through the graphical interface or through the following command in the terminal:
+
+~~~shell
+chmod +x install.sh
+~~~
+
+4. Open a terminal in the folder where the `install.sh` file and the `fuscabr/` folder are located. Run the `install.sh` file as root using the command:
+
+~~~shell
+sudo ./install.sh
+~~~
+
+**Note:** the FUScaBR installer automatically looks for ScadaBR installations in the most common paths, but you can also specify the path where your ScadaBR installation is located. Just enter the proper path right after `./install.sh`. For example:
+
+~~~shell
+sudo ./install.sh "/opt/custom_tomcat_path/webapps/ScadaBR"
+~~~
+
+5. The installation script will run and ask in which language FUScaBR should be installed. Type the number corresponding to your language and press `ENTER`, as shown in the image below:
 
 ![image](lin1.png)
 
+6. Wait for the installation to finish. If everything goes well, the installer will display a message similar to the one shown in the following image:
+
 ![image](lin2.png)
+
+**Important note:** if the same version or a newer version of FUScaBR is installed, the installer will display a warning and will not be able to continue the installation. In this case, you can choose to [install manually](#manual-installation).
+
+7. Clear your browser's cache and enjoy FUScaBR!
+
 
 ## Manual installation
 
 To perform a manual installation of FUScaBR, follow these steps: 
 
-- Go to the [downloads page](https://github.com/celsou/fuscabr/releases/latest) and get the latest version of FUScaBR. Download the `FUScaBR.zip` file.
-- Extract the file `FUScaBR.zip`.
-- Copy the `fuscabr` folder into the `resources/` folder in your ScadaBR installation.
-- In your ScadaBR installation, edit the `WEB-INF/tags/page.tag` and `WEB-INF/jsp/publicView.jsp` files. Add to these files a script tag with the content: `<script src="resources/fuscabr/fuscabr.js" defer></script>`.
-- Clear your browser's cache and enjoy FUScaBR!
+1. Go to the [downloads page](https://github.com/celsou/fuscabr/releases/latest) and get the latest version of FUScaBR. Download the `FUScaBR.zip` file.
+
+2. Extract the `FUScaBR.zip` file.
+
+3. Copy the `fuscabr` folder into the `resources/` folder in your ScadaBR installation.
+
+4. In your ScadaBR installation, edit the `WEB-INF/tags/page.tag` and `WEB-INF/jsp/publicView.jsp` files. Add to these files a script tag with the content: `<script src="resources/fuscabr/fuscabr.js" defer></script>`.
+
+5. Clear your browser's cache and enjoy FUScaBR!
 
 ## Uninstalling FUScaBR
+
+Currently, we do not provide a method to automatically uninstall FUScaBR, but you can manually uninstall it by following these steps:
+
+1. Access your ScadaBR installation folder and navigate to the `webapps/ScadaBR/resources` subfolder.
+
+**Note:** you may need administrator (root) permissions to access this folder.
+
+2. Delete the `fuscabr/` folder. If that folder doesn't exist, delete the `fuscabr.js` file.
+
+3. Again in the ScadaBR installation folder, navigate to the files `webapps/ScadaBR/WEB-INF/tags/page.tag` and `webapps/ScadaBR/WEB-INF/jsp/publicView.jsp`. In these files, look for HTML `<script>` tags that have in the `src` attribute references to the `fuscabr.js` file. Delete all tags found and save files.
+
+4. Clear your browser's cache.
