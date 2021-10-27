@@ -76,6 +76,7 @@ The table below registers all the templates registered in the `htmlTemplates` ar
 | clock.html              | clock                | Digital clock                |
 | fullScreen.html         | full_screen          | Toggle Full Screen           |
 | HTMLImage.html          | html_image           | HTML image                   |
+| logout.html             | button_logout        | Logout button                |
 | runMultipleScripts.html | run_multiple_scripts | Run multiple ScadaBR scripts |
 | silenceAlarms.html      | silence_alarms       | Silence alarms button        |
 | simpleText.html         | simple_text          | Simple text example          |
