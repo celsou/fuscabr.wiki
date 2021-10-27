@@ -33,6 +33,6 @@ Throughout 2021 I started wrapping myself closer to the ScadaBR project. With th
 
 - FUScaBR settings are stored in JSON files. The configuration files are in `resources/fuscabr/conf/common.js` (global settings) and `resources/fuscabr/conf/modules/` (configuration files for each module).
 
-- The FUScaBR translation is also based on JSON files. Each language must have a file containing all translation keys inside the `resources/fuscabr/conf/i18n/` folder. To change the language used, change the `language` and `languageFile` settings in the `resources/fuscabr/conf/common.js` file. Currently there are only translations into Portuguese and English. If a translation file is not found, the language used by default will be English.
+- The FUScaBR translation is also based on JSON files. Each language must have a file containing all translation keys inside the `resources/fuscabr/conf/i18n/` folder. To change the language used, change the `language` and `languageFile` settings in the `resources/fuscabr/conf/common.js` file. Currently there are translations into Portuguese, English and Spanish. If a translation file is not found, the language used by default will be English.
 
 - The `resources/fuscabr/lib/` folder includes third-party Javascript libraries that are dependencies of some FUScaBR modules. The `resources/fuscabr/templates/` folder includes templates used by the Code Snippet module (`html/` and `serverside/` subfolders) or by the other modules of the library (`internal/` subfolder) 
