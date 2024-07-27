@@ -1,19 +1,19 @@
-FUScaBR settings are stored in JSON files. The `common.json` file (inside the `conf/` folder) stores the global library settings. Each module can have its own configuration file, which must be located inside the `conf/modules` folder.
+FBR settings are stored in JSON files. The `common.json` file (inside the `conf/` folder) stores the global library settings. Each module can have its own configuration file, which must be located inside the `conf/modules` folder.
 
-You can change FUScaBR settings simply by editing these JSON files. **Caution: Always check that after an edit the JSON file remains valid.** A good tool for validating JSON files is the website https://jsonlint.com/. 
+You can change FBR settings simply by editing these JSON files. **Caution: Always check that after an edit the JSON file remains valid.** A good tool for validating JSON files is the website https://jsonlint.com/. 
 
-Below is a reference of all configuration entries (global and module-specific) for the latest version of FUScaBR:
+Below is a reference of all configuration entries (global and module-specific) for the latest version of FBR:
 
 ### Global settings (conf/common.json)
 
 | Option       | Type             | Default value                             | Description                                                                                                                                                                                                                                                                                                                        |
 |--------------|------------------|-------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| language     | String           | `en` (*)                                  | Language to be used by FUScaBR (insert language code in ISO 639-1 format [2 letters]).                                                                                                                                                                                                                                             |
-| languageFile | String           | `resources/fuscabr/conf/i18n/en.json` (*) | The path to the JSON file containing the translation of FUScaBR in the language to be used.                                                                                                                                                                                                                                        |
-| modulesPath  | String           | `resources/fuscabr/modules/minified/`     | The folder containing the FUScaBR modules Javascript files. **By default, FUScaBR uses the minified version of the files to speed up loading**                                                                                                                                                                                     |
-| modules      | Array of objects | (omitted)                                 | Each object in this array registers a FUScaBR module. The `name` property sets the name of the module, `file` sets the name of its main Javascript file, the `pages` array specifies which ScadaBR pages FUScaBR will load this module into, and the `enabled` property lets you disable a module without having to unregister it. |
+| language     | String           | `en` (*)                                  | Language to be used by FBR (insert language code in ISO 639-1 format [2 letters]).                                                                                                                                                                                                                                             |
+| languageFile | String           | `resources/fuscabr/conf/i18n/en.json` (*) | The path to the JSON file containing the translation of FBR in the language to be used.                                                                                                                                                                                                                                        |
+| modulesPath  | String           | `resources/fuscabr/modules/minified/`     | The folder containing the FBR modules Javascript files. **By default, FBR uses the minified version of the files to speed up loading**                                                                                                                                                                                     |
+| modules      | Array of objects | (omitted)                                 | Each object in this array registers a FBR module. The `name` property sets the name of the module, `file` sets the name of its main Javascript file, the `pages` array specifies which ScadaBR pages FBR will load this module into, and the `enabled` property lets you disable a module without having to unregister it. |
 
-(*) Some FUScaBR installation methods may allow installation in other languages, changing the default value of this property.
+(*) Some FBR installation methods may allow installation in other languages, changing the default value of this property.
 
 ### Align module (conf/modules/align.json)
 
@@ -46,7 +46,7 @@ Below is a reference of all configuration entries (global and module-specific) f
 | flatpickrFile       | String           | `resources/fuscabr/lib/flatpickr/flatpickr.min.js`        | The path to the main Flatpickr library Javascript file.                                                                                                                                                                                                          |
 | flatpickrCSSFile    | String           | `resources/fuscabr/lib/flatpickr/flatpickr.min.css`       | The path to the main Flatpickr library CSS file.                                                                                                                                                                                                                 |
 | flatpickrLocaleFile | String           | `resources/fuscabr/lib/flatpickr/l10ns/allLocales.min.js` | The path to the Javascript file containing one (or more) translations for Flatpickr.                                                                                                                                                                             |
-| detectBrowserLocale | Boolean          | `true`                                                    | If true, the module will try to detect the current browser language. If false, the module will use the same globally configured language for FUScaBR. In both cases, if the specified language is not found, the calendar will be displayed in English.          |
+| detectBrowserLocale | Boolean          | `true`                                                    | If true, the module will try to detect the current browser language. If false, the module will use the same globally configured language for FBR. In both cases, if the specified language is not found, the calendar will be displayed in English.          |
 | rules               | Array of objects | (omitted)                                                 | This array contains objects that define the rules for creating Flatpickr calendars. Currently there is only one rule, which generates the calendars for the "Graphics Comparator" component of the Graphical Views. **We do not recommend changing this entry.** |
 
 
@@ -62,12 +62,12 @@ Below is a reference of all configuration entries (global and module-specific) f
 
 #### HTML Templates
 
-In FUScaBR, HTML code templates are .html files stored in the folder defined by the `htmlTemplatesFolder` setting. These templates are registered in the Code Snippet module settings through objects. These objects contain the following properties:
+In FBR, HTML code templates are .html files stored in the folder defined by the `htmlTemplatesFolder` setting. These templates are registered in the Code Snippet module settings through objects. These objects contain the following properties:
 1. `file` - define the html filename (without the full path)
-2. `i18n` - defines a translation key (which must also be in the FUScaBR translation files)
+2. `i18n` - defines a translation key (which must also be in the FBR translation files)
 3. `desc` - defines a short description of the template, which will be used if the translation for the `i18n` key is not found.
 
-The table below registers all the templates registered in the `htmlTemplates` array, from the latest FUScaBR version:
+The table below registers all the templates registered in the `htmlTemplates` array, from the latest FBR version:
 
 | file                    | i18n                 | desc                         |
 |-------------------------|----------------------|------------------------------|
@@ -84,12 +84,12 @@ The table below registers all the templates registered in the `htmlTemplates` ar
 
 #### Serverside Script Templates
 
-In FUScaBR, server-side scripts templates are .js files stored in the folder defined by the `serverScriptTemplatesFolder` setting. These templates are registered in the Code Snippet module settings through objects. These objects contain the following properties:
+In FBR, server-side scripts templates are .js files stored in the folder defined by the `serverScriptTemplatesFolder` setting. These templates are registered in the Code Snippet module settings through objects. These objects contain the following properties:
 1. `file` - define the script filename (without the full path)
-2. `i18n` - defines a translation key (which must also be in the FUScaBR translation files)
+2. `i18n` - defines a translation key (which must also be in the FBR translation files)
 3. `desc` - defines a short description of the template, which will be used if the translation for the `i18n` key is not found.
 
-The table below registers all the templates registered in the `serverScriptTemplates` array, from the latest FUScaBR version:
+The table below registers all the templates registered in the `serverScriptTemplates` array, from the latest FBR version:
 
 | file                     | i18n                    | desc                                |
 |--------------------------|-------------------------|-------------------------------------|
@@ -100,8 +100,8 @@ The table below registers all the templates registered in the `serverScriptTempl
 | customizableDataPoint.js | customizable_data_point | Customizable data point             |
 | demoFunctions.js         | demo_functions          | Demo functions                      |
 | dropDownSelector.js      | drop_down_selector      | Drop-down selector                  |
-| fuscabrChartTime.js      | fuscabr_chart_time      | FUScaBR Chart (time based)          |
-| fuscabrChartLatest.js    | fuscabr_chart_latest    | FUScaBR Chart (latest values)       |
+| fuscabrChartTime.js      | fuscabr_chart_time      | FBR Chart (time based)          |
+| fuscabrChartLatest.js    | fuscabr_chart_latest    | FBR Chart (latest values)       |
 | gauge.js                 | gauge                   | Gauge                               |
 | historyCSV.js            | history_csv             | Point values history download (CSV) |
 | horizontalBar.js         | horizontal_bar          | Bar (horizontal)                    |
@@ -130,4 +130,4 @@ The table below registers all the templates registered in the `serverScriptTempl
  Option                     | Type    | Default value | Description                                                                                                                                                                                           |
 |----------------------------|---------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | enablePreventViewDeleting  | Boolean | `false`       | When `true`, clicking the `Delete` button when editing a graphical view will display a message asking for further confirmation. It is only recommended to enable this fix on ScadaBR 1.0CE or earlier |
-| enableChangePositionEditor | Boolean | `true`        | When `true`, FUScaBR will change the positioning of the "floating windows" that are displayed when editing a graphical view, placing them closer to the mouse cursor.                                 |
+| enableChangePositionEditor | Boolean | `true`        | When `true`, FBR will change the positioning of the "floating windows" that are displayed when editing a graphical view, placing them closer to the mouse cursor.                                 |
